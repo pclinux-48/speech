@@ -1,0 +1,14 @@
+# Ignorar a pasta do ambiente virtual (venv)
+venv/
+.venv/
+
+
+
+# Ignorar pastas de cache e compilação do Python
+__pycache__/
+*.pyc
+
+# Ignorar logs e arquivos temporários (Geralmente boa prática)
+*.log
+*.tmp
+
