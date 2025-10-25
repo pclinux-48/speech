@@ -39,7 +39,7 @@ Resultado esperado:
 ### Alterar idioma
 Edite o arquivo `transcribe.py` e ajuste:
 ```python
-texto = r.recognize_google(audio_data, language='pt-BR')
+texto = r.recognize_google(audio_data, language='pt-BR') #pode-se subtitui por 'en-US'
 ```
 Use, por exemplo, `en-US` para inglês.
 
